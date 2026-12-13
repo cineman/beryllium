@@ -20,10 +20,7 @@
     "repositories": [
         {
             "type": "composer",
-            "url": "https://repos-php.cineman.ch",
-            "options":  { "http": {
-                "header": [ "X-Access-Token: BBvDcoQjBCC4MCN8YBZyzPwbZqUZfKLnHvv8ZQVp4RwVDr6dyMuaTYLCBiyBRUmT" ]
-            }}
+            "url": "https://repos-php.cineman.ch"
         }
     ],
     "autoload": {
